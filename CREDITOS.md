@@ -1,0 +1,3 @@
+- **coatepeque** — European Union, Copernicus Sentinel-2 imagery. [LakeCoatepequeElSalvador (cropped).jpg](https://commons.wikimedia.org/wiki/File:LakeCoatepequeElSalvador_%28cropped%29.jpg). [Attribution](https://commons.wikimedia.org). Imagen redimensionada.
+- **suchitoto** — SWENOWENSON. [Suchitoto.jpg](https://commons.wikimedia.org/wiki/File:Suchitoto.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Imagen redimensionada.
+- **tazumal** — Mariordo (Mario Roberto Durán Ortiz). [ES Tazumal 06 2011 2236.jpg](https://commons.wikimedia.org/wiki/File:ES_Tazumal_06_2011_2236.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Imagen redimensionada.

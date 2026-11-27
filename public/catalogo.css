@@ -1,0 +1,36 @@
+:root { color-scheme: light; font-family: "DM Sans", Arial, sans-serif; color: #203b34; background: #faf9f3; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+header { border-bottom: 1px solid #d6ddd2; }
+.barra, main, footer { width: min(1140px, 90%); margin: auto; }
+.barra { min-height: 70px; display: flex; align-items: center; justify-content: space-between; }
+.marca { font: bold 23px Georgia, serif; text-decoration: none; }
+main { padding: 42px 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.07; margin: 0; }
+h1 { font-size: clamp(40px, 5.4vw, 76px); }
+h2 { font-size: 32px; }
+p { line-height: 1.55; }
+.intro { margin-bottom: 32px; font-size: 18px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tarjeta { background: white; border: 1px solid #d7ddd3; }
+.tarjeta a { display: flex; flex-direction: column; height: 100%; text-decoration: none; }
+.tarjeta a:hover h2, .tarjeta a:focus h2 { text-decoration: underline; }
+.tarjeta img { width: 100%; height: 215px; object-fit: cover; }
+.ficha { padding: 22px; display: flex; flex: 1; flex-direction: column; }
+.ficha strong { margin-top: auto; padding-top: 14px; color: #17664f; }
+.meta, dt { font-size: 13px; font-weight: bold; color: #486852; }
+.meta { margin: 0 0 12px; }
+.volver { display: inline-block; margin-bottom: 24px; }
+.detalle, .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+.detalle img { width: 100%; height: 350px; object-fit: cover; }
+.detalle h1 { font-size: clamp(38px, 4vw, 56px); }
+dd { margin: 3px 0 12px; }
+.contacto { border-top: 1px solid #cbd6cd; margin-top: 32px; padding: 30px 0; align-items: start; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+input, textarea { display: block; width: 100%; padding: 10px; background: white; border: 1px solid #91a698; font: inherit; margin-bottom: 14px; }
+button { background: #205941; color: white; padding: 12px 22px; border: 0; font: inherit; cursor: pointer; }
+.aviso { background: #d8ecdc; padding: 14px; }
+.error { color: #983c2b; }
+footer { border-top: 1px solid #d6ddd2; padding: 18px 0; font-size: 13px; }
+@media(max-width: 720px) { .grid, .detalle, .contacto { grid-template-columns: 1fr; } .detalle img { height: 235px; } main { padding: 26px 0; } }
